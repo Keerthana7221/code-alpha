@@ -1,0 +1,18 @@
+Welcome to the company newsletter.
+Contact information:
+- John Doe: john.doe@example.com
+- Sally Smith: sally.smith@example.co.uk
+- repeated address: john.doe@example.com
+
+Random text with hidden contacts:
+Send your suggestions to support@myservice.io or admin@myservice.io.
+Also check out helpdesk@sub.domain.org for technical support.
+
+Invalid examples that should not match:
+- not-an-email@
+- test@@example.com
+- user.name@.com
+- email@example
+
+New entry:
+jane_doe+newsletter@example-mail.com

@@ -1,0 +1,6 @@
+john.doe@example.com
+sally.smith@example.co.uk
+support@myservice.io
+admin@myservice.io
+helpdesk@sub.domain.org
+jane_doe+newsletter@example-mail.com
